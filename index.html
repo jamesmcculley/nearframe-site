@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NearFrame</title>
+<meta name="description" content="Use your Mac from your iPad or iPhone, over USB-C, your home network or Tailscale.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">NearFrame</a>
+  <nav><a href="./" aria-current="page">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Your Mac, on your iPad.</h1>
+  <p class="lead">NearFrame shows your Mac's screen on your iPad or iPhone and lets you use it with touch, a keyboard,
+    a mouse or Apple Pencil. It connects over a USB-C cable, your home network or Tailscale.</p>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>A Mac with Apple silicon (M1 or later) running macOS 15 or later.</li>
+    <li>An iPad or iPhone with iOS / iPadOS 18 or later.</li>
+    <li>The free NearFrame app for the Mac (below) and the NearFrame app on your iPad or iPhone (TestFlight beta).</li>
+  </ul>
+
+  <h2>Get it</h2>
+  <div class="card">
+    <ol>
+      <li><strong>Mac:</strong> download <a href="https://github.com/jamesmcculley/nearframe-site/releases/latest">the
+        NearFrame installer</a> (signed and notarized by Apple) and open it. It asks for your password once, because
+        it installs a small audio driver so the Mac's sound can play on your iPad.</li>
+      <li>On the Mac, allow <strong>Screen Recording</strong> and <strong>Accessibility</strong> for NearFrame when
+        macOS asks (System Settings → Privacy &amp; Security).</li>
+      <li><strong>iPad or iPhone:</strong> install NearFrame from the TestFlight invitation.</li>
+      <li>On the Mac, click the NearFrame icon in the menu bar → <strong>Pair New Device</strong>. On the iPad, add a
+        Mac and scan the code. Allow <strong>Local Network</strong> when iPadOS asks.</li>
+      <li>Tap <strong>Connect</strong>. For the smoothest picture, connect the iPad to the Mac with a USB-C cable.</li>
+    </ol>
+  </div>
+  <p class="small">Problems? See <a href="support.html">Support</a>.</p>
+</main>
+<footer class="small">NearFrame · <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a></footer>
+</body>
+</html>

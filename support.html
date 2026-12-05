@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NearFrame Support</title>
+<meta name="description" content="Help with setting up and connecting NearFrame.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">NearFrame</a>
+  <nav><a href="./">Home</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Support</h1>
+  <p class="lead">Something not working? Check these first, then get in touch.</p>
+
+  <h2>The iPad can't find the Mac</h2>
+  <ul>
+    <li>Make sure the NearFrame icon is in the Mac's menu bar. If not, log out of the Mac and back in (NearFrame
+      starts at login), or install it again.</li>
+    <li>On the iPad: Settings → Privacy &amp; Security → Local Network → turn on NearFrame.</li>
+    <li>The iPad and the Mac must be on the same network, connected with a USB-C cable, or both on Tailscale.</li>
+  </ul>
+
+  <h2>The picture is black, or clicks do nothing</h2>
+  <ul>
+    <li>On the Mac: System Settings → Privacy &amp; Security → <strong>Screen Recording</strong> and
+      <strong>Accessibility</strong> → turn on NearFrame. Then choose Quit NearFrame from its menu and log out of the Mac and back in.</li>
+  </ul>
+
+  <h2>It feels slow</h2>
+  <ul>
+    <li>Use a USB-C cable between the iPad and the Mac: it's the fastest and steadiest connection.</li>
+    <li>On Wi-Fi, a 5 GHz network close to the router helps.</li>
+  </ul>
+
+  <h2>Remove NearFrame from the Mac</h2>
+  <p>In Terminal, run <code>sudo "/Library/Application Support/NearFrame/uninstall.sh"</code>. It removes the app,
+    the audio driver and the login item.</p>
+
+  <h2>Contact</h2>
+  <p>Beta testers: use <strong>Send Beta Feedback</strong> in the TestFlight app (it can include a screenshot), or
+    <a href="https://github.com/jamesmcculley/nearframe-site/issues">open an issue</a>.</p>
+</main>
+<footer class="small">NearFrame · <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a></footer>
+</body>
+</html>
